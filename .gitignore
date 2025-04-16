@@ -1,0 +1,13 @@
+.venv
+venv
+.env
+agentforce_deployments
+dist
+uv.lock
+__pycache__
+.DS_Store
+.mypy_cache
+.ruff_cache
+.vscode
+.idea
+.pytest_cache
