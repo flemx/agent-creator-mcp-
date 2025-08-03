@@ -166,7 +166,7 @@ In Cursor, you can create custom rules to enhance the agent creation process. Fo
 ```
 # After the generate_agent_metadata is called:
 - Create a folder in our project root if it does not exist called: agents
-- Store the JSON output in the agents folder: agent_name.json 
+- Store the JSON output in the agents folder: agent_name.json
 - Create a visual markdown of all the agent information including description, name, utterances, topics, and actions
 - Generate a Mermaid diagram showing the Agent as a Node with Topics as sub-Nodes, and Actions as subnodes of the topics
 - After it is generated, ask if the user wants to deploy the agent
@@ -177,10 +177,10 @@ In Cursor, you can create custom rules to enhance the agent creation process. Fo
 In Claude, you can create a project with instructions to use other MCP servers to enhance the agent creation process:
 
 ```
-- Guide the user to creating their agentforce agent. 
-- Use the get_agent_requirements tool to help gather requirements. 
-- Once enough requirements have been collected, call generate_agent_metadata to generate the whole metadata. 
-- Visualize the topics and agent metadata in the canvas with a React page showing the agent as a node, with topics as sub-nodes, and actions as sub-nodes of topics. 
+- Guide the user to creating their agentforce agent.
+- Use the get_agent_requirements tool to help gather requirements.
+- Once enough requirements have been collected, call generate_agent_metadata to generate the whole metadata.
+- Visualize the topics and agent metadata in the canvas with a React page showing the agent as a node, with topics as sub-nodes, and actions as sub-nodes of topics.
 - Once the topics have been generated, call the deploy_agent to deploy the agent.
 - Check if the agent deployment status is successful.
 ```
